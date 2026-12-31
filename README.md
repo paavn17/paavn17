@@ -8,7 +8,9 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-[Portfolio repository](https://github.com/paavn17/portfolio) · [Explore my projects](https://github.com/paavn17?tab=repositories)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-Download_PDF-2D6A4F?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1PDBKwN6RgHEOjuPivoForibRMkGOm1U5/view) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavan-damarouthu-14208326a/) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-24292F?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eta-seven-13.vercel.app/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavandamarouthu.dev@gmail.com)
+
+[Portfolio source code](https://github.com/paavn17/portfolio) · [Explore all repositories](https://github.com/paavn17?tab=repositories)
 
 </div>
 
@@ -42,7 +44,11 @@ I'm a developer with **1 year of professional experience and 6 months of freelan
 | [Turium AI Knowledge Inbox](https://github.com/paavn17/turium-ai-knowledge-inbox) | Local knowledge inbox with source-cited answers. |
 | [Operations Usage Dashboard](https://github.com/paavn17/id8nxt-usage-dashboard) | Usage analytics and operational dashboard. |
 | [Repeat Repair Finder](https://github.com/paavn17/rentesy-fde-ai) | TypeScript project for identifying repeat repair cases. |
-| [Portfolio](https://github.com/paavn17/portfolio) | Personal developer portfolio and project showcase. |
+| [Portfolio](https://portfolio-eta-seven-13.vercel.app/) · [Source](https://github.com/paavn17/portfolio) | Personal developer portfolio and project showcase. |
+| [AceBot](https://ace-bot-nu.vercel.app/) · [Source](https://github.com/paavn17/AceBot) | Voice-based AI interview platform. |
+| [Sealed Ideas](https://sealed-ideas.web.app/) · [Source](https://github.com/paavn17/sealed-ideas) | Full-stack platform connecting innovators and investors. |
+| [SkillSync](https://skillsync.vercel.app/) | Personal skill and progress tracker. |
+| [Ipsita Das Portfolio](https://ipsita-das.vercel.app/) | Freelance portfolio website. |
 
 ## What I'm looking for
 
